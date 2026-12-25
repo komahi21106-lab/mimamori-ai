@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+<div class="container">
+  <h1>見守りAI</h1>
+  <p>会話に詐欺の危険がないか確認します。</p>
+
+  <textarea id="message" placeholder="会話をここに入力してください"></textarea>
+<button onclick="startVoiceInput()">🎤 音声入力</button>
+  <button onclick="checkMessage()">詐欺の危険性を確認</button>
+
+  <div id="result">ここに判定結果が表示されます。</div>
+</div>
+<div id="testHistory"></div>
+<div id="resultHistory"></div>
