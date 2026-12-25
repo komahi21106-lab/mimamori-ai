@@ -1,0 +1,10 @@
+{
+  "name": "見守りAI",
+  "short_name": "見守りAI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "ja"
+}
